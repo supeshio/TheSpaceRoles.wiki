@@ -8,8 +8,7 @@
 | /name `<string>`<br>/n `<string>`               | 名前を変える                             |
 | /gamecommand<br>/ge                         | ゲームを強制終了させることができます。ゲームを終了させるキーコマンドもあります。|
 | /help<br>/h                                 | コマンドの説明を表示する                          |
-| /namecolor<br>/nc `<colorcode>`              | 色の名前を変える                    |
-| /lobytimer <true/false><br>/It <true/false><br>  | `true = 有効`<br>`false = 無効`<br>ロビータイマーは "true "と "false "でオン・オフできる。<br>ロビータイマーについて詳しくはこちら( 非準備)                         |
+| /namecolor<br>/nc `<colorcode>`              | 色の名前を変える                    |    |
 
 ## キーコマンド
 | キー      | 機能                                                                           | 使えるシーン |
