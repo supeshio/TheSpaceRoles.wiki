@@ -9,7 +9,6 @@
 | /gamecommand<br>/ge                         | Can force the game to end. There are also key commands to end game                         |
 | /help<br>/h                                 | Show command description                          |
 | /namecolor<br>/nc `<colorcode>`              | Change the color of your name                     |
-| /lobytimer <true/false><br>/It <true/false><br>  | `true = Enabled`<br>`false = Disable`<br>Lobby timer can be turned on and off with "true" and "false".<br>For more information about the lobby timer.(Notpreparetion)                         |
 
 ## Key Commands
 | HotKey      | Function                                                                           | Usable Scene  |
