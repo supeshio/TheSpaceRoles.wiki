@@ -34,13 +34,14 @@
 | Impostors | Crewmates | Neutrals | Others |
 | ---------------|---------------|------------- | ---------|
 | EvilGuesser | Engineer | Jackal ||
-| EvilMini | Scientist | Sidekick ||
-| Impostor | Crewmate| Jester ||
-| Vampire | Sheriff |||
-| ShapeShifter | Shifter |||
-| SirialKiller | Seer |||
-| Morphing | NiceGuesser |||
-|| Hacker |||
+| EvilHacker | Scientist | Sidekick ||
+| EvilMini | Crewmate| Jester ||
+| EvilSwapper | Sheriff |||
+| Impostor | Shifter |||
+| Vampire | Seer |||
+| ShapeShifter | NiceGuesser |||
+| SirialKiller | NiceSwapper |||
+| Morphing | Hacker |||
 || Bait |||
 || NiceMini |||
 || Mayor |||
