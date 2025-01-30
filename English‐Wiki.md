@@ -37,11 +37,12 @@
 | EvilHacker | Scientist | Sidekick ||
 | EvilMini | Crewmate| Jester ||
 | EvilSwapper | Sheriff |||
-| Impostor | Shifter |||
-| Vampire | Seer |||
-| ShapeShifter | NiceGuesser |||
-| SirialKiller | NiceSwapper |||
-| Morphing | Hacker |||
+| Ninja |Shifter |||
+| Impostor | Seer |||
+| Vampire |NiceGuesser |||
+| ShapeShifter | NiceSwapper |||
+| SirialKiller | Hacker |||
+| Morphing | Trivia |||
 || Bait |||
 || NiceMini |||
 || Mayor |||
